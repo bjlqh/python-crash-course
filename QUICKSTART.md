@@ -31,6 +31,15 @@ python examples/03_file_io.py
 # FastAPI 示例
 cd examples
 uvicorn 04_fastapi:app --reload
+
+# Java 开发者思维转换（推荐！）
+python examples/05_java_to_python.py
+
+# 实用工具代码
+python examples/06_utilities.py
+
+# AI Agent 入门
+python examples/07_ai_agent.py
 ```
 
 ## 3. 练习

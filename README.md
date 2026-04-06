@@ -408,6 +408,18 @@ def chat_with_ai(message):
 
 ---
 
+## 示例代码目录
+
+| 文件 | 内容 |
+|------|------|
+| `examples/01_basics.py` | 基础语法：变量、控制流、函数 |
+| `examples/02_oop.py` | 面向对象：类、继承、装饰器 |
+| `examples/03_file_io.py` | 文件操作、JSON、CSV |
+| `examples/04_fastapi.py` | Web API 开发 |
+| `examples/05_java_to_python.py` | **Java 开发者必读**：思维转换 |
+| `examples/06_utilities.py` | 实用工具代码片段 |
+| `examples/07_ai_agent.py` | **AI Agent 开发入门** |
+
 ## 下一步
 
 1. 完成上面的练习
